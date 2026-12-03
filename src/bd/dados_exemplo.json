@@ -1,0 +1,22 @@
+{
+  "users": {
+    "u1Abc": { "name": "Jogador Exemplo", "email": "jogador@exemplo.com", "score": 60, "wins": 6, "losses": 2, "draws": 3, "isBot": false },
+    "bot_1": { "name": "Ana Souza", "email": "bot1@demo.com", "score": 90, "wins": 9, "losses": 4, "draws": 1, "isBot": true },
+    "bot_2": { "name": "Bruno Lima", "email": "bot2@demo.com", "score": 30, "wins": 3, "losses": 7, "draws": 2, "isBot": true }
+  },
+  "games": {
+    "g1": { "uid": "u1Abc", "mode": "single", "difficulty": "medio", "result": "win", "points": 10 }
+  },
+  "matches": {
+    "m1": {
+      "playerX": { "uid": "u1Abc", "name": "Jogador Exemplo" },
+      "playerO": { "uid": "u2Def", "name": "Maria Silva" },
+      "players": ["u1Abc", "u2Def"],
+      "board": ["X", "O", "", "", "X", "", "", "O", ""],
+      "turn": "X",
+      "status": "playing",
+      "winner": null,
+      "winLine": null
+    }
+  }
+}
