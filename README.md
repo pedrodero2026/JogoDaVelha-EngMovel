@@ -13,7 +13,7 @@
 
 ## Professor
 
-- Wiu Machado
+- Will Ricardo dos Santos Machado
 
 ### QR Code — Expo Go
 
