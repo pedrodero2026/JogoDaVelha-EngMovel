@@ -8,8 +8,8 @@
 
 ## Integrantes
 
--Pedro de Mello Camargo  
--Flavio de Lima e Silva Neto
+- Pedro de Mello Camargo  
+- Flavio de Lima e Silva Neto
 
 ## Professor
 
