@@ -8,12 +8,12 @@
 
 ## Integrantes
 
-- NOME COMPLETO DO INTEGRANTE 1 (pedrodero2026 - E-mail GitHub)
-- NOME COMPLETO DO INTEGRANTE 2 (Usuário GitHub - E-mail GitHub)
+-Pedro de Mello Camargo  
+-Flavio de Lima e Silva Neto
 
 ## Professor
 
-- NOME DO PROFESSOR
+- Wiu Machado
 
 ### QR Code — Expo Go
 
