@@ -1,0 +1,49 @@
+# Documentação — Velha Arena
+
+## Arquitetura do código-fonte (`src/`)
+
+```
+src/
+├── App.js                  # Ponto de entrada: Provider do Paper + AuthProvider + Navegador
+├── package.json / app.json / babel.config.js
+├── bd/                     # Projeto do banco: regras, modelo de dados, exemplos e exportação
+├── config/
+│   ├── firebase.js         # Inicialização do Firebase (auth + firestore)
+│   └── theme.js            # Tema visual
+├── context/
+│   └── AuthContext.js      # Estado global: usuário logado + perfil em tempo real
+├── navigation/
+│   └── AppNavigator.js     # Navegação em pilha; telas públicas x privadas
+├── services/               # Camada de acesso a dados (todo o acesso ao Firebase)
+│   ├── authService.js      # Cadastro, login, logout e tradução de erros
+│   ├── scoreService.js     # Pontuação, histórico e consulta do ranking
+│   └── matchService.js     # Partidas multiplayer (criar, entrar, jogar, escutar)
+├── game/
+│   └── ticTacToe.js        # Regras do jogo e IA (Minimax), sem dependência de UI
+├── components/
+│   ├── AppHeader.js        # Barra superior reutilizável
+│   └── Board.js            # Tabuleiro 3x3 usado nos dois modos
+└── screens/
+    ├── LoginScreen.js      # Autenticação
+    ├── RegisterScreen.js   # Cadastro
+    ├── HomeScreen.js       # Menu + estatísticas
+    ├── GameScreen.js       # Jogo contra o computador
+    ├── RankingScreen.js    # Ranking (4 acima, jogador, 4 abaixo)
+    ├── LobbyScreen.js      # Lobby multiplayer (N partidas)
+    └── OnlineGameScreen.js # Partida multiplayer em tempo real
+```
+
+**Camadas:** Telas → Componentes → Serviços → Firebase. A lógica do jogo (`game/`) é pura: não depende
+da UI nem do banco, e é usada tanto pela IA quanto pela validação das jogadas online.
+
+## Banco de dados
+
+Veja [banco-de-dados.md](banco-de-dados.md) e a pasta [`src/bd`](../src/bd).
+
+## Como executar
+
+1. Crie um projeto no Firebase Console, ative **Authentication → E-mail/senha** e o **Firestore Database**.
+2. Cole a configuração do app Web em `src/config/firebase.js`.
+3. Cole as regras de `src/bd/firestore.rules` em Firestore → Regras.
+4. No [Expo Snack](https://snack.expo.dev), importe a pasta `src` deste repositório e escaneie o QR Code com o Expo Go.
+5. Na tela de ranking, use **"Gerar jogadores de demonstração"** se houver menos de 9 usuários.

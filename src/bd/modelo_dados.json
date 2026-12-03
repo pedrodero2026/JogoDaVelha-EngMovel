@@ -1,0 +1,38 @@
+{
+  "users": {
+    "<uid do Firebase Auth>": {
+      "name": "string - nome exibido no ranking",
+      "email": "string",
+      "score": "number - pontuação total (ranking)",
+      "wins": "number",
+      "losses": "number",
+      "draws": "number",
+      "isBot": "boolean - true para jogadores de demonstração",
+      "createdAt": "timestamp"
+    }
+  },
+  "games": {
+    "<id automático>": {
+      "uid": "string - referência a users",
+      "mode": "'single'",
+      "difficulty": "'facil' | 'medio' | 'dificil'",
+      "result": "'win' | 'loss' | 'draw'",
+      "points": "number - pontos ganhos (só em vitória)",
+      "playedAt": "timestamp"
+    }
+  },
+  "matches": {
+    "<id automático>": {
+      "playerX": "{ uid: string, name: string } - criador da partida",
+      "playerO": "{ uid: string, name: string } | null - adversário",
+      "players": "array<string> - uids (consulta array-contains)",
+      "board": "array<string>[9] - '', 'X' ou 'O'",
+      "turn": "'X' | 'O' - de quem é a vez",
+      "status": "'waiting' | 'playing' | 'finished' | 'canceled'",
+      "winner": "'X' | 'O' | 'draw' | null",
+      "winLine": "array<number>[3] | null",
+      "createdAt": "timestamp",
+      "updatedAt": "timestamp"
+    }
+  }
+}

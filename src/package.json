@@ -1,0 +1,11 @@
+{
+  "name": "jogo-da-velha-firebase",
+  "version": "1.0.0",
+  "main": "App.js",
+  "dependencies": {
+    "firebase": "8.10.0",
+    "@expo/vector-icons": "^15.0.3",
+    "firebase/firestore": "*",
+    "react-native-paper": "4.9.2"
+  }
+}
