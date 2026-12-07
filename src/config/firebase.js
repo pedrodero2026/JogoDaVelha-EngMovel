@@ -5,13 +5,13 @@ import 'firebase/firestore';
 
 // Credenciais Firebase
 const firebaseConfig = {
-  apiKey: 'AIzaSyDD1jIuhxiJZgcSqxRCbveOX1FIk7xq6BI',
-  authDomain: 'aula-18-11.firebaseapp.com',
-  projectId: 'aula-18-11',
-  storageBucket: 'aula-18-11.firebasestorage.app',
-  messagingSenderId: '930641565544',
-  appId: '1:930641565544:web:5e3a7605474e1dc8a668dd',
-  measurementId: 'G-4BGXS4WKRX',
+  apiKey: 'AIzaSyAXaYVIEEuK2OhEnWPGc4vkpRJy4JpNryg',
+  authDomain: 'jogodavelha-98ef4.firebaseapp.com',
+  projectId: 'jogodavelha-98ef4',
+  storageBucket: 'jogodavelha-98ef4.firebasestorage.app',
+  messagingSenderId: '1090887622867',
+  appId: '1:1090887622867:web:0464b8733937f8cc8c7426',
+  measurementId: 'G-L0YZQM9BFR',
 };
 
 // Inicializar Firebase apenas uma vez
