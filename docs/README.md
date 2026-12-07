@@ -48,3 +48,10 @@ Veja [banco-de-dados.md](banco-de-dados.md) e a pasta [`src/bd`](../src/bd).
 3. Cole as regras de `src/bd/firestore.rules` em Firestore → Regras.
 4. No [Expo Snack](https://snack.expo.dev), importe a pasta `src` deste repositório e escaneie o QR Code com o Expo Go.
 5. Na tela de ranking, use **"Gerar jogadores de demonstração"** se houver menos de 9 usuários.
+
+## Versão para o Expo Snack (arquivo único)
+
+Como a importação de repositórios Git no Snack está desativada, `docs/snack/App.js` traz o app inteiro em
+um só arquivo, gerado automaticamente a partir dos módulos de `src/` (cada bloco `__define('...')`
+corresponde a um arquivo original). No Snack: cole esse conteúdo no `App.js` e as dependências de
+`docs/snack/package.json` no `package.json`.

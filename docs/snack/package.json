@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "firebase": "8.10.0",
+    "@expo/vector-icons": "^15.0.3",
+    "expo-status-bar": "~3.0.9",
+    "react-native-paper": "4.9.2"
+  }
+}
