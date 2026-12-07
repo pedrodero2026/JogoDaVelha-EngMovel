@@ -17,10 +17,9 @@
 
 ### QR Code — Expo Go
 
-<!-- Gere o QR Code no Expo Snack (Run → My Device), salve como presentation/qrcode.png -->
-<img src="presentation/qrcode.png" alt="QR Code para abrir no Expo Go" width="220"/>
+<img width="460" height="479" alt="qrCodeExpo" src="https://github.com/user-attachments/assets/93c2ba9f-6aae-4cc4-bd07-d4886c13d6dc" />
 
-Link do Snack: https://snack.expo.dev/@SEU_USUARIO/velha-arena
+Link do Snack: exp://u.expo.dev/933fd9c0-1666-11e7-afca-d980795c5824?runtime-version=exposdk%3A56.0.0&channel-name=production&snack=%40otota%2Fjogo-da-velha&snack-channel=uifQSsQblk
 
 ## Descrição do projeto
 
