@@ -34,13 +34,13 @@ export default function RegisterScreen({ navigation }) {
       <ScrollView contentContainerStyle={styles.container} keyboardShouldPersistTaps="handled">
         <Title style={styles.title}>Crie sua conta</Title>
         <TextInput label="Nome" mode="outlined" value={name} onChangeText={setName} style={styles.input}
-          left={<TextInput.Icon name="account" />} />
+          left={<TextInput.Icon name="account" icon="account" />} />
         <TextInput label="E-mail" mode="outlined" value={email} onChangeText={setEmail} style={styles.input}
-          keyboardType="email-address" autoCapitalize="none" left={<TextInput.Icon name="email" />} />
+          keyboardType="email-address" autoCapitalize="none" left={<TextInput.Icon name="email" icon="email" />} />
         <TextInput label="Senha" mode="outlined" value={password} onChangeText={setPassword} style={styles.input}
-          secureTextEntry left={<TextInput.Icon name="lock" />} />
+          secureTextEntry left={<TextInput.Icon name="lock" icon="lock" />} />
         <TextInput label="Confirmar senha" mode="outlined" value={confirm} onChangeText={setConfirm} style={styles.input}
-          secureTextEntry left={<TextInput.Icon name="lock-check" />} />
+          secureTextEntry left={<TextInput.Icon name="lock-check" icon="lock-check" />} />
         <HelperText type="error" visible={!!error}>{error}</HelperText>
         <Button mode="contained" onPress={handleRegister} loading={loading} disabled={loading} contentStyle={{ paddingVertical: 6 }}>
           Cadastrar

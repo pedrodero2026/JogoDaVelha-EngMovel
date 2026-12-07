@@ -31,10 +31,10 @@ export default function LoginScreen({ navigation }) {
           <Paragraph>Entre para jogar e subir no ranking</Paragraph>
         </View>
         <TextInput label="E-mail" mode="outlined" value={email} onChangeText={setEmail}
-          keyboardType="email-address" autoCapitalize="none" left={<TextInput.Icon name="email" />} style={styles.input} />
+          keyboardType="email-address" autoCapitalize="none" left={<TextInput.Icon name="email" icon="email" />} style={styles.input} />
         <TextInput label="Senha" mode="outlined" value={password} onChangeText={setPassword}
-          secureTextEntry={!showPass} left={<TextInput.Icon name="lock" />}
-          right={<TextInput.Icon name={showPass ? 'eye-off' : 'eye'} onPress={() => setShowPass(!showPass)} />}
+          secureTextEntry={!showPass} left={<TextInput.Icon name="lock" icon="lock" />}
+          right={<TextInput.Icon name={showPass ? 'eye-off' : 'eye'} icon={showPass ? 'eye-off' : 'eye'} onPress={() => setShowPass(!showPass)} />}
           style={styles.input} />
         <HelperText type="error" visible={!!error}>{error}</HelperText>
         <Button mode="contained" onPress={handleLogin} loading={loading} disabled={loading} contentStyle={styles.btn}>

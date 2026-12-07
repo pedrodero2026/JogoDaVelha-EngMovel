@@ -5,6 +5,7 @@
 ```
 src/
 ├── App.js                  # Ponto de entrada: Provider do Paper + AuthProvider + Navegador
+├── index.js                # Registro do componente raiz (Expo)
 ├── package.json / app.json / babel.config.js
 ├── bd/                     # Projeto do banco: regras, modelo de dados, exemplos e exportação
 ├── config/
@@ -42,8 +43,8 @@ Veja [banco-de-dados.md](banco-de-dados.md) e a pasta [`src/bd`](../src/bd).
 
 ## Como executar
 
-1. Crie um projeto no Firebase Console, ative **Authentication → E-mail/senha** e o **Firestore Database**.
-2. Cole a configuração do app Web em `src/config/firebase.js`.
+1. As credenciais do projeto Firebase (`aula-18-11`) já estão em `src/config/firebase.js`.
+2. No console desse projeto, ative **Segurança → Authentication → E-mail/senha** e o **Firestore Database**.
 3. Cole as regras de `src/bd/firestore.rules` em Firestore → Regras.
 4. No [Expo Snack](https://snack.expo.dev), importe a pasta `src` deste repositório e escaneie o QR Code com o Expo Go.
 5. Na tela de ranking, use **"Gerar jogadores de demonstração"** se houver menos de 9 usuários.

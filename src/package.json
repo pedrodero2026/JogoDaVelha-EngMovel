@@ -1,11 +1,21 @@
 {
-  "name": "jogo-da-velha-firebase",
-  "version": "1.0.0",
-  "main": "App.js",
+  "name": "velha-arena",
+  "license": "0BSD",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
   "dependencies": {
+    "expo": "~54.0.37",
+    "expo-status-bar": "~3.0.9",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
     "firebase": "8.10.0",
     "@expo/vector-icons": "^15.0.3",
-    "firebase/firestore": "*",
     "react-native-paper": "4.9.2"
-  }
+  },
+  "private": true
 }
